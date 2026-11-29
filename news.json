@@ -1,24 +1,57 @@
 [
   {
     "category": "经济",
-    "title": "Butcher blames costs for closure after 127 years",
-    "summary": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
+    "title": "Independent shops pin hopes on Christmas events",
+    "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-11-28T07:18:47Z",
+    "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-11-29T07:36:49Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Will new energy fixes cost more in January?",
-    "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+    "title": "How to cut the cost of Christmas, from dinners to days out",
+    "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-11-27T16:05:32Z",
+    "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-11-29T07:08:06Z",
     "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-11-29T06:55:43Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "What do people think of Translink's off-peak discount ending?",
+    "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-11-29T06:50:21Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+    "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aa…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86019",
+    "publishedAt": "2026-11-28T15:03:53Z",
+    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
@@ -44,28 +77,6 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "经济",
-    "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-    "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-11-27T10:10:36Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "'We're scared to turn our heating on'",
-    "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-11-27T08:47:00Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
     "category": "化工",
     "title": "Magnetic proximity effect in nanoparticle–molecule hybrids enables room-temperature circularly polarized luminescence",
     "summary": "Achieving room-temperature circularly polarized luminescence (CPL) from achiral emitters is challenging because it usually requires elaborate molecular chirality engineering. Now magnetic proximity effects in nanoparticle–molecule hybrids…",
@@ -74,17 +85,6 @@
     "url": "https://www.nature.com/articles/s41557-026-02283-7",
     "publishedAt": "2026-11-27T00:00:00Z",
     "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "图库平台充斥着生成式 AI 图像",
-    "summary": "根据发表在《The Quarterly Journal of Economics》期刊上的一项研究，今天的大型图库平台充斥着生成式 AI 图像。研究针对了一个在…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=85999",
-    "publishedAt": "2026-11-26T08:50:12Z",
-    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
