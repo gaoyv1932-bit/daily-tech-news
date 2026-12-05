@@ -1,34 +1,23 @@
 [
   {
     "category": "经济",
-    "title": "Why people see totally different social media comments",
-    "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+    "title": "Thousands of toys on offer from £1 at charity sale",
+    "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-04T00:14:54Z",
+    "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-05T07:16:33Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-04T00:09:49Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-03T23:02:31Z",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-05T02:34:15Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
@@ -39,7 +28,62 @@
     "source": "BBC Business",
     "sourceId": "bbc-business",
     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-03T22:51:27Z",
+    "publishedAt": "2026-12-05T02:08:26Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-05T01:32:28Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "英国 AI 大臣建议英国人开设两个银行账号",
+    "summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。N…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86080",
+    "publishedAt": "2026-12-04T14:17:16Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "亚马逊限制销售 AI 玩具",
+    "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86077",
+    "publishedAt": "2026-12-04T09:31:26Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "工信部起草人形机器人人机关系伦理标准",
+    "summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86074",
+    "publishedAt": "2026-12-04T07:33:24Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "化工",
+    "title": "Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran landscape",
+    "summary": "Ribosomal incorporation of backbone-modified amino acids remains challenging. Now it has been shown that α-aminoisobutyric acid, used as an evolutionary bridge, enables genetic encoding of cyclic…",
+    "source": "Nature Chemistry",
+    "sourceId": "nature-chemistry",
+    "url": "https://www.nature.com/articles/s41557-026-02313-4",
+    "publishedAt": "2026-12-04T00:00:00Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
@@ -62,50 +106,6 @@
     "sourceId": "solidot",
     "url": "https://www.solidot.org/story?sid=86064",
     "publishedAt": "2026-12-03T08:47:51Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
-    "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86063",
-    "publishedAt": "2026-12-03T07:52:47Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "NSA 建议立即转向后量子加密",
-    "summary": "NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86060",
-    "publishedAt": "2026-12-03T05:47:58Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "教师在帮助学生解难题上优于 AI",
-    "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form c…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86056",
-    "publishedAt": "2026-12-02T14:58:23Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "Steam 用户中使用 Linux 比例达到 4.18%",
-    "summary": "Valve 公布的 2026 年 11 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.18%，比前一个月增长 0.23%…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86051",
-    "publishedAt": "2026-12-02T08:45:00Z",
     "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
@@ -139,17 +139,6 @@
     "sourceId": "nature-chemistry",
     "url": "https://www.nature.com/articles/s41557-026-02283-7",
     "publishedAt": "2026-11-27T00:00:00Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "化工",
-    "title": "The power of O vacancies in electrocatalysis",
-    "summary": "Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now,…",
-    "source": "Nature Chemistry",
-    "sourceId": "nature-chemistry",
-    "url": "https://www.nature.com/articles/s41557-026-02316-1",
-    "publishedAt": "2026-11-26T00:00:00Z",
     "language": "en",
     "summaryType": "source-excerpt"
   }
