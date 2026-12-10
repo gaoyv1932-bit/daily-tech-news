@@ -1,5 +1,82 @@
 [
   {
+    "category": "经济",
+    "title": "US inflation steady at 3.7% - here's what is happening with prices",
+    "summary": "US inflation eased slightly in November due to lower petrol prices.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-10T14:23:08Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-10T14:17:21Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-10T13:26:22Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Politicians approve budget 'to steady ship'",
+    "summary": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-10T13:11:28Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
+    "summary": "Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86134",
+    "publishedAt": "2026-12-10T10:52:03Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+    "summary": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86133",
+    "publishedAt": "2026-12-10T09:37:19Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "Valve 更新 Steam 客户端支持后量子加密",
+    "summary": "Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86128",
+    "publishedAt": "2026-12-09T14:06:19Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
     "category": "AI",
     "title": "ChatGPT 被控为加拿大校园枪击案枪手出谋划策",
     "summary": "今年 2 月 18 岁的 Jesse Van Rootselaar 杀死母亲和 11 岁的弟弟后袭击了她曾就读的中学，在造成 8 人死亡 27 人受伤后选择了自…",
@@ -8,28 +85,6 @@
     "url": "https://www.solidot.org/story?sid=86123",
     "publishedAt": "2026-12-09T09:57:31Z",
     "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Ferrari boss says controversial EV was launched in wrong colour",
-    "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-09T09:57:07Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-09T09:49:37Z",
-    "language": "en",
     "summaryType": "source-excerpt"
   },
   {
@@ -51,50 +106,6 @@
     "sourceId": "solidot",
     "url": "https://www.solidot.org/story?sid=86120",
     "publishedAt": "2026-12-09T08:09:08Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Living wage campaign sets higher rate for 2027",
-    "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-09T07:55:27Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-    "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-09T07:34:38Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方",
-    "summary": "7 月 29 日，一名 Claude 用户在聊天中声称计划当天下午用 C4 炸药炸 Anthropic 旧金山总部。Claude 回复了自杀干预热线和紧急求助电…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86118",
-    "publishedAt": "2026-12-09T07:19:25Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "微软允许用户通过 Google 或苹果账号登陆 Xbox",
-    "summary": "微软正允许用户通过 Google 或苹果账号登陆 Xbox，而不像以前只能用微软账号注册。微软 Xbox 业务 CEO Asha Sharma 公布的视频显示，…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86111",
-    "publishedAt": "2026-12-08T09:07:25Z",
     "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
