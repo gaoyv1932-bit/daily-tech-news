@@ -1,46 +1,57 @@
 [
   {
     "category": "经济",
-    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-11T13:53:36Z",
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-12T11:14:55Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+    "title": "Free kids' Christmas events at 'challenging time'",
+    "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-11T13:47:05Z",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-12T09:17:46Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "NHS contract with Palantir to cost three times original estimate",
-    "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+    "title": "Food bank fears closure could lead to shoplifting",
+    "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-11T13:44:53Z",
+    "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-12T09:07:35Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "We are championing 'overlooked' independent businesses",
-    "summary": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
+    "title": "Recycling centre looking to make Christmas more affordable",
+    "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-11T12:29:12Z",
+    "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-12T07:05:58Z",
     "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "NASA 火星轨道器燃料耗尽，结束 25 年的任务",
+    "summary": "NASA 火星轨道器 Mars Odyssey 燃料耗尽，结束了逾 25 年的轨道探测任务，它创下环绕地球以外天体运行时间最长的飞行器纪录。Mars Odyss…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86146",
+    "publishedAt": "2026-12-11T14:31:00Z",
+    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
@@ -85,17 +96,6 @@
     "url": "https://www.nature.com/articles/s41557-026-02295-3",
     "publishedAt": "2026-12-11T00:00:00Z",
     "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "Linux 基金会宣布面向太空的发行版 Space Grade Linux",
-    "summary": "在东京举行的日本开源峰会上，Linux 基金会宣布了负责维护面向太空任务的发行版 Space Grade Linux 的同名基金会。Space Grade Li…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86135",
-    "publishedAt": "2026-12-10T14:54:45Z",
-    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
