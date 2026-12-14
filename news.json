@@ -1,46 +1,68 @@
 [
   {
     "category": "经济",
-    "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-    "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
+    "title": "AJ Bell latest firm hit by suspected cyber attack",
+    "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-13T07:13:08Z",
+    "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-14T13:31:30Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
-    "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+    "title": "Woman wins a shop rent-free for a year",
+    "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have…",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-13T07:12:23Z",
+    "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-14T12:59:11Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Too few applying for £350 heating subsidy, says MP",
-    "summary": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-13T06:17:47Z",
+    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-14T12:53:07Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Palace warning over Andrew bankers' North Korea links",
-    "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-13T06:01:25Z",
+    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-14T12:31:22Z",
     "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "调查显示 92% 的 Web 开发者使用 AI",
+    "summary": "一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86159",
+    "publishedAt": "2026-12-14T07:59:52Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "OpenAI 发布扩展黎曼猜想证明",
+    "summary": "OpenAI 发布了一系列新的数学论文手稿，其中包括 ABC 猜想和扩展黎曼猜想的证明。扩展黎曼猜想的证明代码已通过 Lean 的验证。OpenAI 竞争对手…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86154",
+    "publishedAt": "2026-12-13T12:56:10Z",
+    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
@@ -66,17 +88,6 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "科技",
-    "title": "泰国反对党领导人成为间谍软件的目标",
-    "summary": "加拿大多伦多大学公民实验室报告，泰国反对党人民党领导人 Natthaphong Ruengpanyawut 的 iPhone 手机在 2026 年遭到多次入侵。…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86142",
-    "publishedAt": "2026-12-11T08:10:58Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
     "category": "化工",
     "title": "Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes",
     "summary": "Antibody-free targeted acyl-proteome mapping requires large spectral libraries conventionally dependent on expensive peptide synthesis. Now, a framework has been developed that bypasses this limitation using acyl-NHS…",
@@ -96,17 +107,6 @@
     "url": "https://www.nature.com/articles/s41557-026-02295-3",
     "publishedAt": "2026-12-11T00:00:00Z",
     "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
-    "summary": "Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86134",
-    "publishedAt": "2026-12-10T10:52:03Z",
-    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
