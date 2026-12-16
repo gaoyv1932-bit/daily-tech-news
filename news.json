@@ -1,12 +1,111 @@
 [
   {
     "category": "经济",
-    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-    "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-15T16:46:39Z",
+    "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-16T10:44:59Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "为追赶 AI 竞争对手 Meta 大规模拆书扫描",
+    "summary": "根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86183",
+    "publishedAt": "2026-12-16T09:27:39Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-16T09:11:30Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Government to propose £150 fee on all households to fund BBC",
+    "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-16T09:09:25Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Tesco plans grocery deliveries by drone",
+    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-16T07:44:32Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "趋势科技成为正在进行的 IIS 漏洞攻击的受害者",
+    "summary": "安全公司也成为了正在进行的 IIS 漏洞攻击的受害者。在微软上周释出补丁修复名为 NemesIIS 的 Microsoft IIS 高危漏洞之后，黑客组织就开始…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86179",
+    "publishedAt": "2026-12-16T06:28:20Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
+    "summary": "微软官方博客宣布，从 2027 年 1 月起 Windows Insider Preview 版本将只支持 UEFI 固件不再支持旧的 BIOS 固件。使用 B…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86178",
+    "publishedAt": "2026-12-16T06:07:34Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "化工",
+    "title": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
+    "summary": "Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched…",
+    "source": "Nature Chemistry",
+    "sourceId": "nature-chemistry",
+    "url": "https://www.nature.com/articles/s41557-026-02305-4",
+    "publishedAt": "2026-12-16T00:00:00Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "化工",
+    "title": "Scalable enantioselective oxidation of aliphatic N -heterocycles via catalytic hydride abstraction",
+    "summary": "Enantioselective C–H functionalization typically relies on non-selective activation followed by asymmetric transformation of a prochiral intermediate. Now chiral oxoammonium catalysts have been developed for direct asymmetric…",
+    "source": "Nature Chemistry",
+    "sourceId": "nature-chemistry",
+    "url": "https://www.nature.com/articles/s41557-026-02296-2",
+    "publishedAt": "2026-12-16T00:00:00Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "化工",
+    "title": "Access to alkylthianthrenium salts for challenging O -, N - and C - alkylation",
+    "summary": "Alkylthianthrenium salts offer opportunities to address challenging alkylation reactions but remain difficult to prepare. Now, structurally diverse alkylthianthrenium salts can be accessed from abundant carboxylic acids…",
+    "source": "Nature Chemistry",
+    "sourceId": "nature-chemistry",
+    "url": "https://www.nature.com/articles/s41557-026-02323-2",
+    "publishedAt": "2026-12-16T00:00:00Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
@@ -19,39 +118,6 @@
     "url": "https://www.solidot.org/story?sid=86175",
     "publishedAt": "2026-12-15T16:06:54Z",
     "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Families rethink festive spend as budgets tighten",
-    "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-15T15:59:28Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Mis-sold car finance scheme scrapped - what happens now?",
-    "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease…",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-15T15:22:51Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-    "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-15T15:14:24Z",
-    "language": "en",
     "summaryType": "source-excerpt"
   },
   {
@@ -77,28 +143,6 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "科技",
-    "title": "维基媒体的硬件成本自 2025 年 12 月以来增至三倍",
-    "summary": "维基媒体基金会表示自 2025 年 12 月以来硬件成本增至三倍，年度支出从 400-500 万美元增至 1300 万美元。原因众所周知，AI 热下大量建造数据…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86166",
-    "publishedAt": "2026-12-15T07:09:55Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "调查显示 92% 的 Web 开发者使用 AI",
-    "summary": "一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86159",
-    "publishedAt": "2026-12-14T07:59:52Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
     "category": "化工",
     "title": "Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes",
     "summary": "Antibody-free targeted acyl-proteome mapping requires large spectral libraries conventionally dependent on expensive peptide synthesis. Now, a framework has been developed that bypasses this limitation using acyl-NHS…",
@@ -106,39 +150,6 @@
     "sourceId": "nature-chemistry",
     "url": "https://www.nature.com/articles/s41557-026-02299-z",
     "publishedAt": "2026-12-11T00:00:00Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "化工",
-    "title": "Stereoselective radical polymerization mediated by organocobalt complexes",
-    "summary": "Controlling polymer tacticity through radical polymerization remains a longstanding challenge. Now, a general strategy for stereocontrolled radical polymerization using amidoporphyrin-supported cobalt complexes is reported. Hydrogen-bonding interactions…",
-    "source": "Nature Chemistry",
-    "sourceId": "nature-chemistry",
-    "url": "https://www.nature.com/articles/s41557-026-02295-3",
-    "publishedAt": "2026-12-11T00:00:00Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "化工",
-    "title": "Two-carbon homologation of alkenyl boronic esters preserving the C(sp 2 )–B bond",
-    "summary": "Organoborane homologation typically relies on Matteson-type reactions for carbon insertion into C–B bonds. Now it has been shown that two-carbon insertion into the C–C bonds of…",
-    "source": "Nature Chemistry",
-    "sourceId": "nature-chemistry",
-    "url": "https://www.nature.com/articles/s41557-026-02318-z",
-    "publishedAt": "2026-12-08T00:00:00Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "化工",
-    "title": "Discovery of electrophilic degraders that exploit SN Ar chemistry",
-    "summary": "Integrating targeted covalent inhibition and targeted protein degradation has shown promise in expanding the druggable proteome. Now, nucleophilic aromatic substitution has been shown to convert inhibitors…",
-    "source": "Nature Chemistry",
-    "sourceId": "nature-chemistry",
-    "url": "https://www.nature.com/articles/s41557-026-02278-4",
-    "publishedAt": "2026-12-07T00:00:00Z",
     "language": "en",
     "summaryType": "source-excerpt"
   }
