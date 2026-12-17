@@ -1,13 +1,57 @@
 [
   {
     "category": "经济",
-    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-16T10:44:59Z",
+    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-17T03:28:01Z",
     "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-17T02:23:09Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-17T01:19:32Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-17T00:18:13Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "欧盟成员国同意启动自己的载人航天项目",
+    "summary": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86187",
+    "publishedAt": "2026-12-16T14:20:12Z",
+    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
@@ -19,39 +63,6 @@
     "url": "https://www.solidot.org/story?sid=86183",
     "publishedAt": "2026-12-16T09:27:39Z",
     "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
-    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-16T09:11:30Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Government to propose £150 fee on all households to fund BBC",
-    "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-16T09:09:25Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Tesco plans grocery deliveries by drone",
-    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-16T07:44:32Z",
-    "language": "en",
     "summaryType": "source-excerpt"
   },
   {
@@ -117,28 +128,6 @@
     "sourceId": "solidot",
     "url": "https://www.solidot.org/story?sid=86175",
     "publishedAt": "2026-12-15T16:06:54Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "针对微软 IIS 漏洞的攻击在扩大",
-    "summary": "微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86170",
-    "publishedAt": "2026-12-15T09:02:26Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "AI 如何影响哈佛的 Math 55 课",
-    "summary": "Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称，它包括了 Studies in Algebra and Group Theory…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86169",
-    "publishedAt": "2026-12-15T08:14:12Z",
     "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
