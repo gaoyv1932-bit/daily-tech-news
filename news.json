@@ -1,46 +1,68 @@
 [
   {
     "category": "经济",
-    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-17T03:28:01Z",
+    "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-18T02:13:28Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-17T02:23:09Z",
+    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-18T00:02:50Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-17T01:19:32Z",
+    "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-18T00:01:55Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-17T00:18:13Z",
+    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-17T23:22:33Z",
     "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "Adobe 为其应用加入生成式 AI 关闭开关",
+    "summary": "面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86197",
+    "publishedAt": "2026-12-17T11:28:14Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "Google 将允许美国学校退出 AI Mode",
+    "summary": "一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86191",
+    "publishedAt": "2026-12-17T06:41:06Z",
+    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
@@ -77,17 +99,6 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "科技",
-    "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
-    "summary": "微软官方博客宣布，从 2027 年 1 月起 Windows Insider Preview 版本将只支持 UEFI 固件不再支持旧的 BIOS 固件。使用 B…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86178",
-    "publishedAt": "2026-12-16T06:07:34Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
     "category": "化工",
     "title": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
     "summary": "Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched…",
@@ -118,17 +129,6 @@
     "url": "https://www.nature.com/articles/s41557-026-02323-2",
     "publishedAt": "2026-12-16T00:00:00Z",
     "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "韩国全民 AI 服务启用第一天故障频发",
-    "summary": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86175",
-    "publishedAt": "2026-12-15T16:06:54Z",
-    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
