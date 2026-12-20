@@ -1,45 +1,67 @@
 [
   {
+    "category": "科技",
+    "title": "中国开始允许大学师生合规访问 Google 等网站",
+    "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scho…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86213",
+    "publishedAt": "2026-12-19T17:09:46Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+    "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86212",
+    "publishedAt": "2026-12-19T17:02:42Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
     "category": "经济",
     "title": "Late Christmas shopping surge 'essential' says retail association",
     "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
     "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-18T23:01:42Z",
+    "publishedAt": "2026-12-19T09:01:46Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Gas bills to rise by £237 a year from January",
-    "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+    "title": "Is it still affordable to study in Bristol?",
+    "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-18T21:26:25Z",
+    "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-19T07:20:07Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "title": "Flat owners complain about 'unfair' service charges",
+    "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-18T16:25:48Z",
+    "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-19T07:12:39Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Bee Network fares frozen for whole of 2027",
-    "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
+    "title": "What's your total Christmas present spend?",
+    "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-18T15:54:49Z",
+    "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-19T06:39:30Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
@@ -55,17 +77,6 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "科技",
-    "title": "Linux Mint 27 释出",
-    "summary": "代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86207",
-    "publishedAt": "2026-12-18T15:22:47Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
     "category": "AI",
     "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
     "summary": "Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说…",
@@ -73,17 +84,6 @@
     "sourceId": "solidot",
     "url": "https://www.solidot.org/story?sid=86206",
     "publishedAt": "2026-12-18T08:35:43Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "Windows 11 KB5135566 问题可能需要用户重新安装操作系统",
-    "summary": "大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86205",
-    "publishedAt": "2026-12-18T08:05:09Z",
     "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
