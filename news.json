@@ -1,46 +1,68 @@
 [
   {
     "category": "经济",
-    "title": "Cost of living squeeze hitting foodbank donations",
-    "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+    "title": "Foodbank welcomes Christmas vouchers to help families",
+    "summary": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-23T06:09:08Z",
+    "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-24T06:13:23Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+    "title": "Charity food market helps families at Christmas",
+    "summary": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-23T03:03:02Z",
+    "url": "https://www.bbc.co.uk/news/articles/c65yywykjyplo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-24T06:10:51Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Why TV prices are beating inflation",
-    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+    "title": "Festive party offers relief to struggling families",
+    "summary": "Ashford families talk about how they are keeping the Christmas magic alive amid rising costs.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-23T00:01:37Z",
+    "url": "https://www.bbc.co.uk/news/articles/cmn002nqve5po?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-24T06:09:24Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
   {
     "category": "经济",
-    "title": "Share Energy set to increase electricity prices by 21%",
-    "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+    "title": "Community spirit helps people in need at Christmas",
+    "summary": "Volunteers and organisations in Handsworth share meals, gifts and festive support with people in need.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-22T21:37:36Z",
+    "url": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-24T05:58:39Z",
     "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "我们开始像 AI 聊天机器人那样说话？",
+    "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 Ch…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86242",
+    "publishedAt": "2026-12-23T16:10:09Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "循环神经网络又要回来了",
+    "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 T…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86241",
+    "publishedAt": "2026-12-23T15:16:11Z",
+    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
@@ -51,28 +73,6 @@
     "sourceId": "solidot",
     "url": "https://www.solidot.org/story?sid=86233",
     "publishedAt": "2026-12-22T16:26:47Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
-    "summary": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 A…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86231",
-    "publishedAt": "2026-12-22T09:30:53Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "Anthropic 对模型的安全限制引发广泛争议",
-    "summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86229",
-    "publishedAt": "2026-12-22T06:40:55Z",
     "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
@@ -107,28 +107,6 @@
     "url": "https://www.nature.com/articles/s41557-026-02289-1",
     "publishedAt": "2026-12-22T00:00:00Z",
     "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
-    "summary": "密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86221",
-    "publishedAt": "2026-12-21T12:40:15Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "Linux 7.4 释出",
-    "summary": "Linus Torvalds 在内核邮件列表上宣布释出 Linux 7.4。该版本创下了多个记录：包含了来自近 3,500 名贡献者的近 24,000 个非合并…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86217",
-    "publishedAt": "2026-12-21T08:03:55Z",
-    "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
   {
