@@ -1,12 +1,45 @@
 [
   {
+    "category": "科技",
+    "title": "好奇号漫游车创造火星表面运行时长记录",
+    "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86259",
+    "publishedAt": "2026-12-25T16:09:56Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "China warns of global economic chaos over US chip law",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-25T14:01:20Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
     "category": "经济",
     "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
     "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
     "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-24T22:54:03Z",
+    "publishedAt": "2026-12-25T08:19:46Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+    "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-25T07:52:16Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
@@ -22,17 +55,6 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "经济",
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-24T16:40:54Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
     "category": "AI",
     "title": "Anthropic 新模型拒绝回答数学问题",
     "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护…",
@@ -41,17 +63,6 @@
     "url": "https://www.solidot.org/story?sid=86251",
     "publishedAt": "2026-12-24T16:22:35Z",
     "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Council seeks to reassure people over bank details request",
-    "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-24T15:44:29Z",
-    "language": "en",
     "summaryType": "source-excerpt"
   },
   {

@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T06:23:46Z",
+  "updatedAt": "2026-12-26T06:10:43Z",
   "schedule": "每天北京时间 08:17 左右",
   "sources": [
     {
       "id": "solidot",
       "name": "Solidot",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "id": "nature-chemistry",
       "name": "Nature Chemistry",
-      "status": "ok",
+      "status": "stale",
       "count": 4
     },
     {
@@ -21,5 +21,5 @@
       "count": 4
     }
   ],
-  "count": 13
+  "count": 14
 }
