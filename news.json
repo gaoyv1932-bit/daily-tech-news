@@ -1,45 +1,67 @@
 [
   {
     "category": "经济",
+    "title": "Man who sofa surfed for two years calls for housing action",
+    "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-29T07:10:17Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Cost of living increases raise debt concerns",
+    "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-29T06:28:44Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+    "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86281",
+    "publishedAt": "2026-12-29T05:37:33Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
+    "summary": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86278",
+    "publishedAt": "2026-12-28T13:18:23Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-28T09:25:52Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
     "source": "BBC Business",
     "sourceId": "bbc-business",
     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-28T04:52:41Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-28T03:37:58Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "You don't need a receipt - your rights to return Christmas presents",
-    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-28T00:45:30Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2026-12-27T19:16:26Z",
+    "publishedAt": "2026-12-28T08:29:23Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
@@ -73,17 +95,6 @@
     "sourceId": "solidot",
     "url": "https://www.solidot.org/story?sid=86259",
     "publishedAt": "2026-12-25T16:09:56Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "AI",
-    "title": "Anthropic 新模型拒绝回答数学问题",
-    "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86251",
-    "publishedAt": "2026-12-24T16:22:35Z",
     "language": "zh-CN",
     "summaryType": "source-excerpt"
   },
