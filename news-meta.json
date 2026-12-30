@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:21:40Z",
+  "updatedAt": "2026-12-30T06:46:53Z",
   "schedule": "每天北京时间 08:17 左右",
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "id": "nature-chemistry",
       "name": "Nature Chemistry",
-      "status": "stale",
+      "status": "ok",
       "count": 4
     },
     {
