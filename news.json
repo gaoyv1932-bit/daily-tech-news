@@ -1,5 +1,71 @@
 [
   {
+    "category": "科技",
+    "title": "2026 年可能是程序员停止手写代码的第一年",
+    "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86317",
+    "publishedAt": "2027-01-01T15:07:41Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "AI",
+    "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+    "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86315",
+    "publishedAt": "2027-01-01T14:27:20Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "科技",
+    "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+    "summary": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人…",
+    "source": "Solidot",
+    "sourceId": "solidot",
+    "url": "https://www.solidot.org/story?sid=86313",
+    "publishedAt": "2027-01-01T13:41:58Z",
+    "language": "zh-CN",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2027-01-01T10:43:50Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "Energy bills are soaring - here are four things you can do",
+    "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2027-01-01T09:15:44Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
+    "category": "经济",
+    "title": "It's now easier to end a subscription - here's how to do it",
+    "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+    "source": "BBC Business",
+    "sourceId": "bbc-business",
+    "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2027-01-01T08:59:50Z",
+    "language": "en",
+    "summaryType": "source-excerpt"
+  },
+  {
     "category": "经济",
     "title": "Why it's getting easier to end your subscriptions",
     "summary": "Why it's getting easier to end your subscriptions",
@@ -7,39 +73,6 @@
     "sourceId": "bbc-business",
     "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_campaign=rss&at_medium=RSS",
     "publishedAt": "2027-01-01T06:41:47Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Could you be entitled to a £100 energy payment?",
-    "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill…",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2027-01-01T06:18:08Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2027-01-01T04:10:27Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "经济",
-    "title": "Will I get the £100 energy payment and when will I receive it?",
-    "summary": "Here is what you need to know about the payment that millions will receive from January.",
-    "source": "BBC Business",
-    "sourceId": "bbc-business",
-    "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_campaign=rss&at_medium=RSS",
-    "publishedAt": "2027-01-01T01:36:19Z",
     "language": "en",
     "summaryType": "source-excerpt"
   },
@@ -66,17 +99,6 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "科技",
-    "title": "新浏览器 Ladybird 释出首个 Windows 版本",
-    "summary": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86302",
-    "publishedAt": "2026-12-31T06:30:42Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
     "category": "AI",
     "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
     "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主…",
@@ -88,25 +110,14 @@
     "summaryType": "source-excerpt"
   },
   {
-    "category": "AI",
-    "title": "AI 音乐人在 Spotify 上大量流失听众",
-    "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86295",
-    "publishedAt": "2026-12-30T07:43:47Z",
-    "language": "zh-CN",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "科技",
-    "title": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
-    "summary": "广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。 问题的根源是 glibc 对环境变…",
-    "source": "Solidot",
-    "sourceId": "solidot",
-    "url": "https://www.solidot.org/story?sid=86294",
-    "publishedAt": "2026-12-30T07:00:55Z",
-    "language": "zh-CN",
+    "category": "化工",
+    "title": "An NHC-stabilized heavier isocyanate and its conversion into analogues of carbamic acid, urea and urethane",
+    "summary": "Despite the central role of isocyanates in synthesis, the preparation of their ‘all-heavier’ congeners is challenging. Now a carbene-stabilized isocyanate congener featuring P, Si and Te…",
+    "source": "Nature Chemistry",
+    "sourceId": "nature-chemistry",
+    "url": "https://www.nature.com/articles/s41557-026-02308-1",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "language": "en",
     "summaryType": "source-excerpt"
   },
   {
@@ -139,17 +150,6 @@
     "sourceId": "nature-chemistry",
     "url": "https://www.nature.com/articles/s41557-026-02335-y",
     "publishedAt": "2026-12-21T00:00:00Z",
-    "language": "en",
-    "summaryType": "source-excerpt"
-  },
-  {
-    "category": "化工",
-    "title": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
-    "summary": "Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched…",
-    "source": "Nature Chemistry",
-    "sourceId": "nature-chemistry",
-    "url": "https://www.nature.com/articles/s41557-026-02305-4",
-    "publishedAt": "2026-12-16T00:00:00Z",
     "language": "en",
     "summaryType": "source-excerpt"
   }
